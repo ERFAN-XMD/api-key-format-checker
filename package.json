@@ -1,0 +1,23 @@
+{
+  "name": "api-key-format-checker",
+  "version": "1.0.0",
+  "description": "Validate, score, and safely mask API keys before saving or sending them.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "api",
+    "api-key",
+    "security",
+    "nodejs",
+    "validation"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
